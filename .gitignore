@@ -1,0 +1,16 @@
+# AWS SAM build artifacts
+.aws-sam/
+samconfig.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Deploy-generated frontend config (contains the deployed API URL)
+frontend/config.js
+
+# OS / editor
+.DS_Store
+*.swp
